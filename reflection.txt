@@ -1,0 +1,12 @@
+Reflection on AI-Assisted Testing with Pynguin
+==============================================
+Student: Ali Naqi (23F-3052) & Wijdan Hyder (23F-3024)
+
+1. Efficiency:
+Pynguin generated test cases much faster than writing them manually. It covered edge cases like negative numbers and non-string inputs almost instantly.
+
+2. Coverage:
+The generated tests achieved high branch coverage. It correctly identified paths for composite numbers in the prime check and empty strings in the palindrome check, which we might have overlooked.
+
+3. Limitations:
+While the structural coverage was good, some variables names in the generated code were generic (e.g., `int_0`). We had to manually review the tests to ensure they made semantic sense for our specific business logic. Overall, it's a powerful tool for regression testing but requires human oversight.

@@ -1,0 +1,12 @@
+target/
+*.class
+.settings/
+.classpath
+.project
+.idea/
+*.iml
+*.log
+allure-results/
+allure-report/
+test-output/
+.DS_Store
